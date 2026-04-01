@@ -20,7 +20,7 @@ Los usuarios deberían poder:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: https://www.frontendmentor.io/solutions/utilizacion-de-javascript-y-css-DZRQer6YIZ
 - Live Site URL: https://frontendmentor-time-tracking-franco.netlify.app/
 
 ## My process
